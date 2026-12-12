@@ -117,6 +117,38 @@
       border-top: 1px solid var(--line);
     }
 
+    /* ===== 技能進度條（A 版） ===== */
+    .skill-bars { display: grid; gap: 20px; }
+    .skill-bar {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 22px;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .skill-bar:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px rgba(63, 58, 54, .10);
+    }
+    .skill-bar-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 10px;
+    }
+    .skill-bar-head .skill-name { display: inline; }
+    .track {
+      height: 14px;
+      border-radius: 999px;
+      background: #ece5d8;
+      overflow: hidden;
+    }
+    .fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #a8c3a2, var(--accent-dark));
+    }
+
     /* ===== 經歷時間軸 ===== */
     .timeline {
       list-style: none;
@@ -274,20 +306,29 @@
       <div class="container">
         <h2>技能</h2>
       <!-- skills:start -->
-      <ul class="skills-list">
-        <li class="skill-item">
-          <span class="skill-name">吉他</span>
-          <span class="skill-level">專精</span>
-        </li>
-        <li class="skill-item">
-          <span class="skill-name">排球</span>
-          <span class="skill-level">略懂</span>
-        </li>
-        <li class="skill-item">
-          <span class="skill-name">特戰英豪</span>
-          <span class="skill-level">大師</span>
-        </li>
-      </ul>
+      <div class="skill-bars">
+        <div class="skill-bar">
+          <div class="skill-bar-head">
+            <span class="skill-name">吉他</span>
+            <span class="skill-level">專精 · 90%</span>
+          </div>
+          <div class="track"><div class="fill" style="width: 90%"></div></div>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-bar-head">
+            <span class="skill-name">排球</span>
+            <span class="skill-level">略懂 · 45%</span>
+          </div>
+          <div class="track"><div class="fill" style="width: 45%"></div></div>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-bar-head">
+            <span class="skill-name">特戰英豪</span>
+            <span class="skill-level">大師 · 95%</span>
+          </div>
+          <div class="track"><div class="fill" style="width: 95%"></div></div>
+        </div>
+      </div>
       <!-- skills:end -->
       </div>
     </section>
