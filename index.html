@@ -172,6 +172,58 @@
       font-size: .9rem;
       font-weight: 700;
     }
+
+    /* ===== 視覺優化：柔和配色、圓角與 hover 效果 ===== */
+    html { scroll-behavior: smooth; }
+    body { background: linear-gradient(180deg, #fdfaf4 0%, #f4f7f0 100%); }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, .92);
+      box-shadow: 0 2px 14px rgba(63, 58, 54, .06);
+    }
+    .nav-links a { transition: color .25s ease; }
+    .nav-links a:hover { color: var(--accent-dark); }
+    h2 {
+      display: inline-block;
+      padding-bottom: 6px;
+      border-bottom: 4px solid #d9e4d4;
+    }
+    .hero img { box-shadow: 0 18px 40px rgba(85, 112, 79, .18); }
+    .btn { transition: transform .25s ease, background .25s ease, box-shadow .25s ease; }
+    .btn:hover {
+      background: var(--accent-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(85, 112, 79, .28);
+    }
+    .about-card, .contact-card { box-shadow: 0 10px 30px rgba(63, 58, 54, .06); }
+    .skill-item, .project-card {
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .skill-item:hover, .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 34px rgba(63, 58, 54, .12);
+    }
+
+    /* ===== 響應式設計：手機版（寬度 600px 以下）改為單欄 ===== */
+    @media (max-width: 600px) {
+      section { padding: 44px 0; }
+      nav { flex-direction: column; gap: 8px; }
+      .nav-links { justify-content: center; gap: 14px; }
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 44px 0 36px;
+        gap: 28px;
+      }
+      .hero img { width: min(78vw, 320px); margin: 0 auto; }
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.5rem; }
+      .skills-list { grid-template-columns: 1fr; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .about-card, .contact-card { padding: 22px; }
+    }
   </style>
 </head>
 <body>
