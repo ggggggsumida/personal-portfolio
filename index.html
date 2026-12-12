@@ -142,6 +142,43 @@
       border-top: 1px solid var(--line);
     }
 
+    /* ===== 技能標籤雲（B 版） ===== */
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(63, 58, 54, .06);
+    }
+    .tag {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: #eef3ec;
+      color: var(--accent-dark);
+      font-weight: 700;
+      transition: transform .25s ease, background .25s ease, box-shadow .25s ease;
+    }
+    .tag:hover {
+      transform: translateY(-4px) scale(1.03);
+      background: #dfeadb;
+      box-shadow: 0 12px 24px rgba(85, 112, 79, .18);
+    }
+    .tag .tag-level { font-size: .85rem; font-weight: 400; color: var(--muted); }
+    .tag-lg { font-size: 1.45rem; padding: 16px 30px; }
+    .tag-md { font-size: 1.2rem; }
+    .tag-sm { font-size: 1rem; }
+    @media (max-width: 600px) {
+      .tag-cloud { padding: 22px; gap: 12px; }
+      .tag-lg { font-size: 1.2rem; padding: 12px 22px; }
+    }
+
     /* ===== 經歷時間軸 ===== */
     .timeline {
       list-style: none;
@@ -312,20 +349,11 @@
       <div class="container">
         <h2>技能</h2>
       <!-- skills:start -->
-      <ul class="skills-list">
-        <li class="skill-item">
-          <span class="skill-name">吉他</span>
-          <span class="skill-level">專精</span>
-        </li>
-        <li class="skill-item">
-          <span class="skill-name">排球</span>
-          <span class="skill-level">略懂</span>
-        </li>
-        <li class="skill-item">
-          <span class="skill-name">特戰英豪</span>
-          <span class="skill-level">大師</span>
-        </li>
-      </ul>
+      <div class="tag-cloud">
+        <span class="tag tag-lg">吉他<span class="tag-level">專精</span></span>
+        <span class="tag tag-lg">特戰英豪<span class="tag-level">大師</span></span>
+        <span class="tag tag-sm">排球<span class="tag-level">略懂</span></span>
+      </div>
       <!-- skills:end -->
       </div>
     </section>
