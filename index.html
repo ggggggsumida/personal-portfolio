@@ -116,6 +116,62 @@
       color: var(--muted);
       border-top: 1px solid var(--line);
     }
+
+    /* ===== 經歷時間軸 ===== */
+    .timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 0 26px;
+      border-left: 3px solid var(--line);
+    }
+    .timeline li { position: relative; padding: 0 0 28px 10px; }
+    .timeline li:last-child { padding-bottom: 4px; }
+    .timeline li::before {
+      content: "";
+      position: absolute;
+      left: -36px;
+      top: 8px;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 3px solid var(--bg);
+    }
+    .period { color: var(--accent-dark); font-weight: 700; margin: 0; }
+    .timeline h3 { margin: 2px 0 6px; font-size: 1.15rem; }
+    .timeline p { color: var(--muted); margin: 0; }
+
+    /* ===== 作品卡片 ===== */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .project-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+    }
+    .project-card img.contain { object-fit: contain; background: #101418; }
+    .project-body { padding: 20px 22px 24px; }
+    .project-body h3 { margin: 0 0 8px; }
+    .project-body p { color: var(--muted); }
+    .role {
+      display: inline-block;
+      padding: 3px 12px;
+      border-radius: 999px;
+      background: #eef3ec;
+      color: var(--accent-dark);
+      font-size: .9rem;
+      font-weight: 700;
+    }
   </style>
 </head>
 <body>
@@ -127,6 +183,8 @@
         <div class="nav-links">
         <a href="#about">關於我</a>
         <a href="#skills">技能</a>
+        <a href="#experience">經歷</a>
+        <a href="#projects">作品</a>
         <a href="#contact">聯絡方式</a>
         </div>
       </nav>
@@ -181,6 +239,63 @@
       <!-- skills:end -->
       </div>
     </section>
+
+  <!-- 經歷時間軸 -->
+  <section id="experience">
+    <div class="container">
+      <h2>經歷</h2>
+      <ul class="timeline">
+        <li>
+          <p class="period">國中</p>
+          <h3>音樂比賽得獎</h3>
+          <p>參加音樂比賽並得獎，是我和音樂結緣的重要經驗，也讓我更喜歡站上舞台把一首曲子完整呈現出來。</p>
+        </li>
+        <li>
+          <p class="period">高中</p>
+          <h3>大隊接力前三名</h3>
+          <p>和同學一起拚下大隊接力前三名。接力棒交出去的那一刻才知道，團隊合作比一個人跑得快更重要。</p>
+        </li>
+        <li>
+          <p class="period">大一</p>
+          <h3>一堂價值 12,000 元的交通安全課</h3>
+          <p>騎摩托車時和別人對撞，賠償了 NT$12,000。荷包痛了一下，但也學到騎車要專心、保持安全距離，該負責的就要負責——這大概是大一最貴、也最實用的一堂課。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 作品展示 -->
+  <section id="projects">
+    <div class="container">
+      <h2>作品</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="images/lego.jpg" alt="樂高塔樓造型作品">
+          <div class="project-body">
+            <h3>樂高大賽</h3>
+            <p>以塔樓為造型的樂高作品，從結構堆疊到屋頂、階梯等細節都自己動手完成，考驗耐心和空間概念。</p>
+            <span class="role">角色：設計與組裝</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="images/pikachu.jpg" alt="手作皮卡丘造型作品">
+          <div class="project-body">
+            <h3>皮卡丘</h3>
+            <p>手作的皮卡丘立體造型作品，圓滾滾的臉頰和招牌耳朵是重點，上色時特別注意黃色的飽和度。</p>
+            <span class="role">角色：造型製作與上色</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <img class="contain" src="images/cpp-project.jpg" alt="C++ 程式設計作業執行畫面">
+          <div class="project-body">
+            <h3>程式設計作業</h3>
+            <p>用 C++ 的 while 迴圈計算：每次完成作業成績就成長一定的百分比，要完成幾次作業才能達到預期成績。</p>
+            <span class="role">角色：程式設計與測試</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
     <!-- 聯絡方式 -->
     <section id="contact">
