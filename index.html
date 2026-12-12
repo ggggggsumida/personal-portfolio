@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>詹宥熙（zhan）｜個人簡歷</title>
+  <meta name="description" content="詹宥熙的個人簡歷網站：輔仁大學醫資系大一，喜歡聽音樂、打球、打遊戲。">
+  <style>
+    /* ===== 基本設定 ===== */
+    :root {
+      --bg: #faf7f1;
+      --surface: #ffffff;
+      --text: #3f3a36;
+      --muted: #7a736a;
+      --accent: #7a9b76;
+      --accent-dark: #55704f;
+      --line: #e7ded2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container { width: min(1080px, 92%); margin: 0 auto; }
+    section { padding: 64px 0; }
+    h1 { font-size: 2.6rem; line-height: 1.25; margin: 8px 0 12px; }
+    h2 { font-size: 1.8rem; margin: 0 0 24px; }
+    p { margin: 0 0 16px; }
+    a { color: var(--accent-dark); }
+
+    /* ===== 導覽列 ===== */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 0;
+    }
+    .brand { font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 20px; }
+    .nav-links a { color: var(--text); text-decoration: none; }
+
+    /* ===== 主視覺 ===== */
+    .hero {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 44px;
+      align-items: center;
+      padding: 72px 0 56px;
+    }
+    .hero img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 24px;
+      border: 1px solid var(--line);
+    }
+    .eyebrow { color: var(--accent-dark); font-weight: 700; letter-spacing: .12em; margin: 0; }
+    .subtitle { font-size: 1.15rem; color: var(--muted); }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    /* ===== 關於我 ===== */
+    .about-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px;
+    }
+
+    /* ===== 技能 ===== */
+    .skills-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .skill-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+    }
+    .skill-name { display: block; font-size: 1.2rem; font-weight: 700; }
+    .skill-level { color: var(--muted); }
+
+    /* ===== 聯絡方式 ===== */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px;
+      text-align: center;
+    }
+    footer {
+      padding: 28px 0 40px;
+      text-align: center;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+  <!-- 導覽列：錨點連結平滑捲動到各區塊 -->
+  <header>
+    <div class="container">
+      <nav>
+        <a class="brand" href="#top">詹宥熙 · zhan</a>
+        <div class="nav-links">
+        <a href="#about">關於我</a>
+        <a href="#skills">技能</a>
+        <a href="#contact">聯絡方式</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 主視覺：個人資訊 -->
+    <div class="container">
+      <div class="hero">
+        <img src="images/profile.jpg" alt="詹宥熙小時候在雪地裡張開雙手的照片">
+        <div>
+          <p class="eyebrow">輔仁大學醫資系 · 大一</p>
+          <h1>你好，我是詹宥熙</h1>
+          <p class="subtitle">也可以叫我 zhan。喜歡聽音樂、打球、打遊戲，正在醫療資訊的路上慢慢探索。</p>
+          <a class="btn" href="mailto:415570119@cloud.fju.edu.tw">寫信給我</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 關於我 -->
+    <section id="about">
+      <div class="container">
+        <h2>關於我</h2>
+        <div class="about-card">
+          <p>我是詹宥熙，目前就讀輔仁大學醫資系一年級。平常喜歡聽音樂、打球和打遊戲，生活簡單但不無聊。</p>
+          <p>音樂和運動是我放鬆的方式，遊戲則讓我練習反應和團隊溝通。希望之後能把這些興趣和醫療資訊的專業結合起來，做出真正有用的東西。</p>
+          <!-- interests -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 技能展示 -->
+    <section id="skills">
+      <div class="container">
+        <h2>技能</h2>
+      <!-- skills:start -->
+      <ul class="skills-list">
+        <li class="skill-item">
+          <span class="skill-name">吉他</span>
+          <span class="skill-level">專精</span>
+        </li>
+        <li class="skill-item">
+          <span class="skill-name">排球</span>
+          <span class="skill-level">略懂</span>
+        </li>
+        <li class="skill-item">
+          <span class="skill-name">特戰英豪</span>
+          <span class="skill-level">大師</span>
+        </li>
+      </ul>
+      <!-- skills:end -->
+      </div>
+    </section>
+
+    <!-- 聯絡方式 -->
+    <section id="contact">
+      <div class="container">
+        <h2>聯絡方式</h2>
+        <div class="contact-card">
+          <p>想找我聊音樂、打球或打遊戲，都歡迎寫信給我。</p>
+          <p><a href="mailto:415570119@cloud.fju.edu.tw">415570119@cloud.fju.edu.tw</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© 2026 詹宥熙（zhan）· 個人簡歷網站</div>
+  </footer>
+</body>
+</html>
