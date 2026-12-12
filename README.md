@@ -20,3 +20,9 @@
 ## 本機預覽
 
 直接用瀏覽器開啟 `index.html` 即可，或使用 VS Code 的 Live Server 擴充功能。
+
+## 版本回復說明（git revert）
+
+我在這次作業中使用 git revert 回復某個 commit，原因是高飽和配色降低閱讀舒適度、不符合想要的舒服風格，因此回復柔和配色。
+
+具體來說，我先嘗試了一個高飽和的配色版本（commit：`style: try a high-saturation color theme`），實際看過之後覺得顏色太刺眼、文字不好讀，和我想要的「舒服」風格不合，所以用 `git revert` 建立一個新的 commit 來撤銷那次變更，而不是用 `git reset` 刪除歷史。這樣可以保留完整的版本紀錄，也能讓別人看懂我為什麼改回來。
